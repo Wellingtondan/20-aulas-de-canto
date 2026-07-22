@@ -2284,6 +2284,1428 @@ O aluno está preparado quando demonstra:
 
 ---
 
+---
+
+# 🎤 MÉTODO DE CANTO
+
+# MÓDULO 2 — CONSTRUÇÃO DO INSTRUMENTO VOCAL
+
+## Sistema de Evolução por Competências
+
+"Agora que o aluno compreende como a música funciona, ele começa a compreender como o próprio instrumento funciona."
+
+---
+
+# 🎯 Objetivo
+
+O objetivo deste módulo é desenvolver a técnica vocal através da consciência corporal, respiratória e sonora.
+
+O aluno aprenderá a produzir uma voz:
+
+- saudável;
+- equilibrada;
+- eficiente;
+- consciente.
+
+O foco deixa de ser apenas cantar notas corretas e passa a ser:
+
+**Como produzir essas notas utilizando o corpo corretamente.**
+
+---
+
+# Competências Desenvolvidas
+
+## 🌬 Respiração
+
+O aluno desenvolverá:
+
+☐ Controle do fluxo de ar  
+☐ Sustentação respiratória  
+☐ Economia de ar  
+☐ Coordenação respiração/voz  
+
+---
+
+## 🎤 Emissão Vocal
+
+O aluno desenvolverá:
+
+☐ Produção vocal saudável  
+☐ Estabilidade sonora  
+☐ Controle da intensidade  
+☐ Ataque vocal consciente  
+
+---
+
+## 🔊 Ressonância
+
+O aluno desenvolverá:
+
+☐ Percepção vibratória  
+☐ Amplificação natural da voz  
+☐ Direcionamento do som  
+
+---
+
+## 🗣 Comunicação Vocal
+
+O aluno desenvolverá:
+
+☐ Dicção  
+☐ Clareza das palavras  
+☐ Expressividade  
+
+---
+
+# 📊 Avaliação Inicial do Módulo
+
+## Diagnóstico Vocal
+
+| Competência | Nível 1 a 5 |
+|-|-|
+| Postura | |
+| Respiração | |
+| Apoio | |
+| Emissão | |
+| Ataque Vocal | |
+| Ressonância | |
+| Dicção | |
+| Projeção | |
+
+---
+
+# ETAPA 1
+
+# CONHECENDO E ORGANIZANDO O INSTRUMENTO VOCAL
+
+---
+
+# 🎯 AULA 1 — MISSÃO: RAIO-X DA VOZ
+
+## Objetivo
+
+Identificar como o aluno utiliza atualmente sua voz.
+
+---
+
+## Avaliação Inicial
+
+### Respiração
+
+Teste:
+
+"S"
+
+Tempo:
+
+_____ segundos
+
+
+---
+
+### Emissão
+
+Testar:
+
+- Vogal A sustentada.
+- Lip trill.
+- Sirene.
+
+Observar:
+
+☐ Voz presa
+
+☐ Excesso de ar
+
+☐ Instabilidade
+
+☐ Tensão
+
+
+---
+
+### Corpo
+
+Avaliar:
+
+Postura:
+
+☐ Livre
+
+☐ Tensa
+
+
+Mandíbula:
+
+☐ Relaxada
+
+☐ Travada
+
+
+Ombros:
+
+☐ Soltos
+
+☐ Elevados
+
+
+---
+
+## Exercícios
+
+- Respiração silenciosa.
+- Lip trill.
+- Sons sustentados.
+
+---
+
+## Resultado
+
+Criar:
+
+"Mapa vocal inicial do aluno."
+
+---
+
+# 🎯 AULA 2 — MISSÃO: CONTROLE DO MOTOR VOCAL
+
+## Tema
+
+Respiração aplicada ao canto
+
+---
+
+## Objetivo
+
+Transformar respiração natural em respiração musical.
+
+---
+
+## Testes
+
+Antes:
+
+"S":
+
+____ segundos
+
+Depois:
+
+"S":
+
+____ segundos
+
+
+---
+
+## Exercícios
+
+### Sustentação
+
+S
+
+F
+
+V
+
+
+### Controle
+
+Crescendo:
+
+fraco → forte
+
+
+Decrescendo:
+
+forte → fraco
+
+
+---
+
+## Missão
+
+Sustentar uma nota mantendo:
+
+☐ Afinação
+
+☐ Fluxo constante
+
+☐ Corpo relaxado
+
+
+---
+
+# 🎯 AULA 3 — MISSÃO: APOIO VOCAL
+
+## Tema
+
+Estabilidade da voz
+
+---
+
+## Objetivo
+
+Desenvolver controle da pressão do ar.
+
+---
+
+## Conteúdo
+
+O apoio não é força.
+
+É coordenação.
+
+---
+
+## Exercícios
+
+- Vogais sustentadas.
+- Notas longas.
+- Escalas pequenas.
+
+---
+
+## Avaliação
+
+| Critério | Resultado |
+|-|-|
+| Sustenta nota | |
+| Mantém afinação | |
+| Controla ar | |
+
+---
+
+# 🎯 AULA 4 — MISSÃO: LIBERANDO O INSTRUMENTO
+
+## Tema
+
+Postura e tensão vocal
+
+---
+
+## Objetivo
+
+Eliminar movimentos que prejudicam a voz.
+
+---
+
+## Avaliar
+
+Pescoço
+
+Mandíbula
+
+Língua
+
+Ombros
+
+---
+
+## Exercícios
+
+- Alongamento.
+- Relaxamento facial.
+- Vocalização livre.
+
+---
+
+## Missão
+
+Cantar a mesma frase:
+
+Antes:
+
+voz tensionada
+
+Depois:
+
+voz livre
+
+Registrar diferença.
+
+---
+
+# 🎯 AULA 5 — MISSÃO: PRIMEIRO SOM CONSCIENTE
+
+## Tema
+
+Emissão vocal
+
+---
+
+## Objetivo
+
+Produzir som com equilíbrio.
+
+---
+
+## Exercícios
+
+Semiocluídos:
+
+☐ Lip trill
+
+☐ Tongue trill
+
+☐ Canudo
+
+
+Coordenação:
+
+Mum
+
+Gee
+
+Goo
+
+
+---
+
+## Avaliação
+
+Som:
+
+☐ Livre
+
+☐ Preso
+
+☐ Soprado
+
+☐ Equilibrado
+
+---
+
+# ETAPA 2
+
+# CONSTRUÇÃO DA EMISSÃO VOCAL
+
+---
+
+# 🎯 AULA 6 — MISSÃO: O COMEÇO DA NOTA
+
+## Tema
+
+Ataque vocal
+
+---
+
+## Objetivo
+
+Controlar como a nota inicia.
+
+---
+
+## Trabalhar
+
+Ataque coordenado
+
+Ataque aspirado
+
+Ataque glótico
+
+
+---
+
+## Exercícios
+
+Vogais:
+
+A
+
+E
+
+I
+
+O
+
+U
+
+
+Sílabas:
+
+Mum
+
+Nay
+
+Gee
+
+
+---
+
+# 🎯 AULA 7 — MISSÃO: VOZ ESTÁVEL
+
+## Objetivo
+
+Manter qualidade sonora.
+
+---
+
+## Exercícios
+
+- Escalas de 5 notas.
+- Arpejos.
+- Notas longas.
+
+---
+
+## Avaliação
+
+☐ Afinação
+
+☐ Estabilidade
+
+☐ Controle
+
+
+---
+
+# 🎯 AULA 8 — MISSÃO: COORDENAÇÃO VOZ E AR
+
+## Objetivo
+
+Integrar respiração e emissão.
+
+---
+
+## Exercícios
+
+- Frases longas.
+- Vocalizes ligados.
+- Legato.
+
+---
+
+## Desafio
+
+Cantar frase sem:
+
+☐ Perder ar
+
+☐ Apertar garganta
+
+☐ Cair afinação
+
+
+---
+
+# 🎯 AULA 9 — MISSÃO: FLEXIBILIDADE VOCAL
+
+## Objetivo
+
+Desenvolver mobilidade.
+
+---
+
+## Exercícios
+
+- Sirenes.
+- Slides.
+- Glissandos.
+- Arpejos.
+
+
+---
+
+# 🎯 AULA 10 — MISSÃO: PRIMEIRA EVOLUÇÃO VOCAL
+
+## Avaliação Parcial
+
+Comparação:
+
+Aula 1 × Aula 10
+
+
+| Competência | Inicial | Atual |
+|-|-|-|
+| Respiração | | |
+| Apoio | | |
+| Emissão | | |
+| Controle | | |
+
+---
+
+# Próxima etapa:
+
+## Aulas 11 a 20
+
+Ressonância
+
+Colocação vocal
+
+Projeção
+
+Dicção
+
+Aplicação musical
+
+Avaliação final
+
+---
+
+---
+
+# 🎤 MÉTODO DE CANTO
+
+# MÓDULO 2 — CONSTRUÇÃO DO INSTRUMENTO VOCAL
+
+---
+
+# ETAPA 3
+
+# RESSONÂNCIA, COLOCAÇÃO E PROJEÇÃO VOCAL
+
+## Objetivo da Etapa
+
+Desenvolver uma emissão vocal mais eficiente utilizando os espaços de ressonância, melhorando a qualidade sonora sem aumentar o esforço.
+
+---
+
+# 🎯 AULA 11 — MISSÃO: DESCOBRINDO A RESSONÂNCIA
+
+## Tema
+
+Onde o som se amplia?
+
+---
+
+## Objetivo
+
+Compreender que a voz é produzida pelas pregas vocais, mas ganha qualidade através do trato vocal.
+
+---
+
+## Competências
+
+☑ Ressonância  
+☑ Percepção corporal  
+☑ Qualidade sonora  
+
+---
+
+# Conceito
+
+O cantor não deve empurrar o som.
+
+Ele deve permitir que o som seja organizado e amplificado.
+
+---
+
+# Avaliação Inicial
+
+Cantar uma vogal sustentada:
+
+"A"
+
+Observar:
+
+☐ Som preso
+
+☐ Som espalhado
+
+☐ Som equilibrado
+
+---
+
+# Exercícios
+
+## Vibração
+
+Mmmm
+
+Objetivo:
+
+Sentir vibração nos lábios.
+
+---
+
+Nnnn
+
+Objetivo:
+
+Perceber vibração frontal.
+
+---
+
+NG
+
+Objetivo:
+
+Sentir espaço interno.
+
+---
+
+# Vocalizes
+
+Mmm → Mi
+
+Nnn → Ne
+
+NG → Ah
+
+---
+
+# Aplicação
+
+Comparar:
+
+Voz sem ajuste
+
+X
+
+Voz com ressonância
+
+---
+
+# Registro
+
+Sensação encontrada:
+
+_________________
+
+---
+
+---
+
+# 🎯 AULA 12 — MISSÃO: CRIANDO FOCO VOCAL
+
+## Tema
+
+Direcionamento do som
+
+---
+
+## Objetivo
+
+Desenvolver uma voz mais clara e presente.
+
+---
+
+## Competências
+
+☑ Ressonância
+
+☑ Projeção
+
+☑ Controle vocal
+
+---
+
+# Exercícios
+
+## NG
+
+NG → A
+
+NG → E
+
+NG → I
+
+
+---
+
+## Sons com consoantes facilitadoras
+
+GEE
+
+NAY
+
+MUM
+
+
+Objetivo:
+
+Ajudar a organizar o início do som.
+
+---
+
+# Aplicação
+
+Executar:
+
+Escala de 5 notas.
+
+Comparar:
+
+Som pesado
+
+Som focado
+
+---
+
+# Avaliação
+
+O aluno consegue:
+
+☐ Produzir brilho sem força
+
+☐ Manter conforto
+
+☐ Direcionar o som
+
+---
+
+---
+
+# 🎯 AULA 13 — MISSÃO: EQUILÍBRIO DA VOZ
+
+## Tema
+
+Peso vocal e leveza
+
+---
+
+## Objetivo
+
+Aprender a controlar diferentes qualidades sonoras.
+
+---
+
+## Conceito
+
+Uma voz eficiente precisa equilibrar:
+
+Peso
+
++
+
+Leveza
+
+---
+
+# Exercícios
+
+## Peso controlado
+
+MUM
+
+BUB
+
+
+## Leveza
+
+WOO
+
+NG
+
+
+---
+
+# Vocalizes
+
+Escalas:
+
+5 notas
+
+1-3-5-3-1
+
+---
+
+# Aplicação
+
+Cantar uma frase:
+
+Primeiro:
+
+voz pesada
+
+Depois:
+
+voz equilibrada
+
+---
+
+# Registro
+
+Melhor ajuste:
+
+_________________
+
+---
+
+---
+
+# 🎯 AULA 14 — MISSÃO: CAMINHO ENTRE AS NOTAS
+
+## Tema
+
+Flexibilidade vocal
+
+---
+
+## Objetivo
+
+Desenvolver liberdade entre regiões graves e agudas.
+
+---
+
+## Competências
+
+☑ Coordenação
+
+☑ Flexibilidade
+
+☑ Controle
+
+---
+
+# Exercícios
+
+## Sirenes
+
+Grave → Agudo → Grave
+
+
+---
+
+## Slides
+
+Deslizar entre notas.
+
+---
+
+## Arpejos
+
+1-3-5-8-5-3-1
+
+
+---
+
+# Atenção
+
+Evitar:
+
+☐ Empurrar
+
+☐ Levantar queixo
+
+☐ Prender respiração
+
+---
+
+# Avaliação
+
+Extensão confortável:
+
+Grave:
+
+_____
+
+Agudo:
+
+_____
+
+---
+
+---
+
+# 🎯 AULA 15 — MISSÃO: A VOZ QUE COMUNICA
+
+## Tema
+
+Dicção e articulação
+
+---
+
+## Objetivo
+
+Melhorar entendimento da letra sem prejudicar a emissão.
+
+---
+
+## Competências
+
+☑ Dicção
+
+☑ Clareza
+
+☑ Expressão
+
+---
+
+# Conteúdo
+
+A voz cantada precisa equilibrar:
+
+Vogal = sustentação
+
+Consoante = clareza
+
+---
+
+# Exercícios
+
+## Articulação
+
+PA TA KA
+
+BA DA GA
+
+MA ME MI MO MU
+
+
+---
+
+## Vogais
+
+A
+
+E
+
+I
+
+O
+
+U
+
+
+Observar:
+
+- abertura;
+- estabilidade;
+- mudança de qualidade.
+
+---
+
+# Aplicação
+
+Escolher uma música.
+
+Avaliar:
+
+☐ Palavras claras
+
+☐ Vogais bem sustentadas
+
+☐ Frases compreendidas
+
+---
+
+---
+
+# ETAPA 4
+
+# INTEGRAÇÃO TÉCNICA E APLICAÇÃO MUSICAL
+
+---
+
+# 🎯 AULA 16 — MISSÃO: PROJETANDO A VOZ
+
+## Tema
+
+Projeção vocal
+
+---
+
+## Objetivo
+
+Aumentar a presença da voz sem gritar.
+
+---
+
+## Conceito
+
+Projeção não é força.
+
+É eficiência.
+
+---
+
+# Exercícios
+
+## Dinâmica vocal
+
+Piano
+
+Mezzo
+
+Forte
+
+
+---
+
+## Crescendo
+
+Fraco → Forte
+
+
+---
+
+## Decrescendo
+
+Forte → Fraco
+
+
+---
+
+# Aplicação
+
+Cantar frases musicais controlando:
+
+☑ Volume
+
+☑ Qualidade
+
+☑ Apoio
+
+---
+
+# Avaliação
+
+Projeção:
+
+1 2 3 4 5
+
+---
+
+---
+
+# 🎯 AULA 17 — MISSÃO: TÉCNICA DENTRO DA MÚSICA
+
+## Tema
+
+Aplicação vocal
+
+---
+
+## Objetivo
+
+Utilizar técnica durante uma música completa.
+
+---
+
+# Análise Musical
+
+Escolher repertório.
+
+Identificar:
+
+## Respiração
+
+Onde respirar?
+
+____________
+
+
+## Apoio
+
+Onde sustentar?
+
+____________
+
+
+## Projeção
+
+Onde aumentar intensidade?
+
+____________
+
+
+## Dicção
+
+Quais palavras precisam destaque?
+
+____________
+
+
+---
+
+# Execução
+
+Cantar:
+
+Primeira vez:
+
+normal
+
+Segunda vez:
+
+aplicando técnica
+
+---
+
+# Comparação
+
+Diferenças:
+
+_________________
+
+---
+
+---
+
+# 🎯 AULA 18 — MISSÃO: CANTOR TÉCNICO
+
+## Tema
+
+Integração das habilidades
+
+---
+
+## Objetivo
+
+Executar todas as competências juntas.
+
+---
+
+# Circuito Vocal
+
+## Estação 1
+
+Respiração
+
+☐ Controle de ar
+
+
+---
+
+## Estação 2
+
+Emissão
+
+☐ Som equilibrado
+
+
+---
+
+## Estação 3
+
+Ressonância
+
+☐ Som focado
+
+
+---
+
+## Estação 4
+
+Dicção
+
+☐ Texto claro
+
+
+---
+
+## Estação 5
+
+Música
+
+☐ Aplicação completa
+
+
+---
+
+# Registro
+
+Maior evolução:
+
+_________________
+
+Maior desafio:
+
+_________________
+
+---
+
+---
+
+# 🎯 AULA 19 — MISSÃO: GRAVAÇÃO DA EVOLUÇÃO
+
+## Tema
+
+Comparação técnica
+
+---
+
+## Objetivo
+
+Observar mudanças entre início e final do módulo.
+
+---
+
+# Gravação
+
+Registrar:
+
+## Exercício 1
+
+Escala vocal
+
+
+## Exercício 2
+
+Vocalize
+
+
+## Exercício 3
+
+Música
+
+
+---
+
+# Comparação
+
+Aula 1:
+
+Como era a voz?
+
+_________________
+
+
+Aula 19:
+
+Como está a voz?
+
+_________________
+
+
+---
+
+# Avaliação
+
+☐ Mais estabilidade
+
+☐ Mais controle
+
+☐ Menos tensão
+
+☐ Melhor projeção
+
+---
+
+---
+
+# 🎯 AULA 20 — MISSÃO FINAL: CONSTRUÇÃO DO INSTRUMENTO VOCAL
+
+## Avaliação Final do Módulo 2
+
+---
+
+# Objetivo
+
+Avaliar o desenvolvimento técnico vocal adquirido durante o semestre.
+
+---
+
+# Painel de Evolução
+
+| Competência | Inicial | Final |
+|-|-|-|
+| Postura | | |
+| Respiração | | |
+| Apoio | | |
+| Emissão | | |
+| Ataque Vocal | | |
+| Ressonância | | |
+| Dicção | | |
+| Projeção | | |
+| Coordenação | | |
+
+---
+
+# Circuito Final
+
+## 🌬 Respiração
+
+☐ Controle do fluxo
+
+☐ Sustentação
+
+
+---
+
+## 🎤 Emissão
+
+☐ Som saudável
+
+☐ Estabilidade
+
+
+---
+
+## 🎯 Ataque Vocal
+
+☐ Início preciso das notas
+
+
+---
+
+## 🔊 Ressonância
+
+☐ Uso eficiente dos espaços
+
+
+---
+
+## 🗣 Dicção
+
+☐ Clareza das palavras
+
+
+---
+
+## 📢 Projeção
+
+☐ Intensidade sem esforço
+
+
+---
+
+# Apresentação Final
+
+O aluno executará:
+
+☑ Vocalize técnico
+
+☑ Exercício de controle vocal
+
+☑ Uma música completa
+
+---
+
+# Resultado do Módulo
+
+Aluno:
+
+____________________
+
+Data:
+
+____ / ____ / ______
+
+
+Professor:
+
+____________________
+
+
+---
+
+# 🎓 Passaporte do Cantor
+
+## Construção do Instrumento Vocal
+
+☐ Respiração controlada
+
+☐ Apoio desenvolvido
+
+☐ Emissão equilibrada
+
+☐ Ataque consciente
+
+☐ Ressonância aplicada
+
+☐ Dicção clara
+
+☐ Projeção vocal
+
+☐ Técnica aplicada ao repertório
+
+
+---
+
 # Próximo nível:
 
-🎤 MÓDULO 2 — CONSTRUÇÃO DO INSTRUMENTO VOCAL
+# 🎤 MÓDULO 3
+# REGISTROS VOCAIS E TRANSIÇÕES DE VOZ
